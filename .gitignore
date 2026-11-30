@@ -167,3 +167,30 @@ cython_debug/
 
 # project environment
 env_recsys_start/
+# Local datasets and generated artifacts
+*.parquet
+/model_data/
+/models/
+/recommendations/
+
+# Virtual environments
+/env_recsys_start/
+
+# Notebook backups
+/recommendations_backup.ipynb
+.ipynb_checkpoints/
+
+# Credentials and environment variables
+.env
+.env.*
+!.env.example
+.aws/
+
+# Generated recommendation service storage
+/service_data/
+
+# Local service logs
+/uvicorn.log
+
+# Required test results
+!test_service.log
